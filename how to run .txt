@@ -1,0 +1,16 @@
+how to run 
+
+open anaconda prompt from search
+
+type 
+
+conda activate tf
+
+type
+
+cd C:\Users\manoj\Desktop\Stress-Detector 
+
+type
+
+python app.py ( enter u will get ip address ctrl + click on link 127 website will open ) 
+
